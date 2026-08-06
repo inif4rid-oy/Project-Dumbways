@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Project Dumbways</title>
+        <!--Link CSS-->
+        <link rel="stylesheet" href="./assets/CSS/style.css">
+        <!--link bootstrap-->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous">
+        <!--link cdnjs-->
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+            integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    </head>
+    <body>
+        <!--Navbar-->
+        <nav class="navbar navbar-expand-lg bg-white border-bottom"
+            style="box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"> <img src="./image/logo.png"
+                        alt="Casio" width="150px" height="100px"
+                        class="d-inline-block align-text-top"
+                        style="position: relative; left: 30%;  "></a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse"
+                    id="navbarSupportedContent"
+                    style="position: relative; right: 8%;  ">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page"
+                                href="#home" style="color: black;">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#project"
+                                style="color: black;">Project</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skill"
+                                style="color: black;">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact"
+                                style="color: black;">Contact</a>
+                        </li>
+                        <form class="d-flex" role="search">
+                            <a href="./image/CV.pdf" download
+                                class="btn btn-primary isi"
+                                role="button">
+                                <span style="color: white;">Download CV
+                                </span>
+                            </a>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+            <!--Hero section-->
+            <section class="herosection" id="home">
+                <div class="container-hero">
+                    <!--content kiri-->
+                    <div class="content-hero">
+
+                        <h1 class="card-content-hero" title="Judul"
+                            style="font-family: Inter;">HI I'm <span
+                                style="color:blueviolet">Mashdar
+                                Farid</span></h1>
+                        <p class="card-content-hero" title="deskripsi"
+                            style="font-family: montserrat; font-size:large; justify-self: auto;">Passionate
+                            about building modern websites
+                            and interactive game experiences.</p>
+                        <div class="font_web">
+                            <i class="fa-duotone fa-solid fa-laptop fa-xl"
+                                style="--fa-primary-color: rgb(135, 135, 135); --fa-secondary-color: rgb(4, 4, 4); --fa-secondary-opacity: 1;"></i>
+                            <span
+                                style="color: blueviolet;font-family: montserrat; margin-left: 1%;"><b>Web
+                                    developer</b></span>
+                        </div>
+                        <div class="font_games">
+                            <i class="fa-solid fa-gamepad fa-xl"></i>
+                            <span
+                                style="color: blueviolet;font-family: montserrat; margin-left: 1%;"><b>Game
+                                    Developer</b></span>
+                        </div>
+                        <div class="card-button">
+                            <a href="#project" class="btn btn-primary isi"
+                                role="button">
+                                <span style="color: black;">View My
+                                    project</span>
+                            </a>
+                            <a role="button" class="btn btn-light"
+                                style="border: 1px solid black;"
+                                href="#contact"> Contact Me
+                            </a>
+                        </div>
+                        <div class="card-icon-hero">
+                            <a href="https://www.instagram.com/f.a_rid/"
+                                style="color: inherit;"><i
+                                    class="fa fa-brands fa-square-instagram fa-xl"></i></a>
+                            <a href="https://github.com/inif4rid-oy"
+                                style="color: inherit;"><i
+                                    class=" fa fa-brands fa-square-github fa-xl"></i></a>
+                            <a
+                                href="https://www.linkedin.com/in/mashdar-farid-504922426/"
+                                style="color: inherit;"><i
+                                    class="fa fa-brands fa-square-linkedin fa-xl"></i></a>
+                            <a
+                                href="https://mail.google.com/mail/?view=cm&fs=1&to=inif4rid@gmail.com"
+                                style="color: inherit;"><i
+                                    class="fa fa-solid fa-envelope fa-xl"></i></a>
+                        </div>
+
+                    </div>
+                    <!--content kanan-->
+                    <div class="content_foto">
+
+                        <img class="fotoprofile" src="./image/profile.png"
+                            alt="profile foto">
+
+                    </div>
+                </div>
+            </section>
+            <!--Featured section-->
+            <section class=" Featured_Section" id="project">
+                <div class="Featured_header">
+                    <h3><span
+                            style="border-bottom: 4px solid black; padding-bottom: 6px;">
+
+                            Projects I've Worked On</span></h3>
+                    <a role="button" class="btn btn-link">View all</a>
+                </div>
+                <div class="container-faetured">
+                    <div class="row">
+                        <div class="col-sm-4 project">
+                            <img src="./image/game.png" class="foto">
+                            <h5 class="descripsiont"><b> Game Platform</b></h5>
+                            <p>A 2D platformer game built with GameMaker Studio,
+                                combining classic platforming elements with an
+                                original storyline and unique concept</p>
+                            <div class="tool"
+                                style="width: 150px; border: 2px solid blueviolet; background-color: blueviolet; border-radius: 6px; text-align: center;margin-bottom: 2%;">
+                                <span
+                                    style="color: white; ;">
+                                    GameMaker Studio
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-4 project">
+                            <img src="./image/Screenshot 2026-08-04 144615.png"
+                                class="foto" style="height: 250px;">
+                            <h5 class="descripsiont"><b>MIT app inventot
+                                    project</b></h5>
+                            <p>An Android mobile application developed using MIT
+                                App Inventor, combining interactive UI with
+                                custom block-based logic</p>
+                            <div class="tool"
+                                style="width: 150px; border: 2px solid blueviolet; background-color: blueviolet; border-radius: 6px; text-align: center;margin-bottom: 2%;">
+                                <span
+                                    style="color: white; ;">
+                                    Mit App Inventor
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!--skill sectionn-->
+                <section class=" Skills_section" id="skill">
+                    <div class="skill-content-header">
+                        <h3><span
+                                style="border-bottom: 4px solid black; padding-bottom: 6px;">
+
+                                My Toolkit</span></h3>
+                    </div>
+                    <div class="container-skill">
+                        <div class="row">
+                            <div class="col-auto skill">
+                                <i class="fa-solid fa-code fa-2xl"></i>
+                                <p
+                                    style="text-align: center; margin-top: 50%;">html</p>
+                            </div>
+                            <div class="col-auto skill">
+                                <i class="fa-solid fa-hashtag fa-2xl"></i>
+                                <p
+                                    style="text-align: center; margin-top: 50%;">css</p>
+                            </div>
+                            <div class="col-auto skill">
+                                <div class="icon" style="margin-top: 25%;">
+                                    <i class="fa-brands fa-square-js fa-2xl"
+                                        style="color: rgb(255, 212, 59); "></i>
+                                </div>
+                                <p
+                                    style="text-align: center; margin-top: 40%;">Javascript</p>
+                            </div>
+                            <div class="col-auto skill">
+                                <div class="icon">
+                                    <svg role="img" viewBox="0 0 24 24"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        style="height: 30px; width: 30px;"><title>Gamemaker</title><path
+                                            d="M.012 11.994 12.006 0l11.982 12.006h-6.831l-5.163-5.151-5.151 5.151 5.163 5.151v-5.151h5.151v6.903L12.006 24z" /></svg>
+                                </div>
+                                <p
+                                    style="text-align: center; margin-top: 10%;">Gamemaker
+                                    studio</p>
+                            </div>
+                        </div>
+                    </section>
+                    <!--contact section-->
+                    <section class="contactsection" id="contact">
+                        <div class="container_contact">
+                            <!--content kiri-->
+                            <div class="content-contact">
+                                <h4>Contact Me</h4>
+                                <p>Feel free to reach out if you have any
+                                    feedback, suggestions, or just want to
+                                    connect</p>
+                                <div>
+                                    <i
+                                        class="fa-pixel fa-regular fa-envelope fa-xl"></i>
+                                    <span> inif4rid@gmail.com</span>
+                                </div>
+                                <div>
+                                    <i
+                                        class="fa-mosaic fa-solid fa-location-dot fa-xl"></i>
+                                    <span>Bekasi, Indonesia</span>
+                                </div>
+                            </div>
+                            <!--content kanan-->
+                            <div class="content-form-contact">
+                                <form id="Contact">
+                                    <div>
+                                        <input type="text"
+                                            placeholder="Masukan nama"
+                                            class="contact" id="nama">
+                                        <input type="text"
+                                            placeholder="Masukan Email"
+                                            class="contact" id="email">
+                                    </div>
+                                    <div class="mb-3">
+                                        <textarea type="text"
+                                            placeholder="Masukan Pesan"
+                                            style="margin-top: 2%; height: 100px;"
+                                            class="form-control"
+                                            id="pesan"></textarea>
+                                    </div>
+                                    <div class="text-end">
+                                        <button type="submit"
+                                            class="btn btn-primary"
+                                            id="btnsend">Send
+                                            Message</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </section>
+                    <!--footer-->
+
+                    <div class="card text-center"
+                        style="background-color: black; border-radius: 0%;">
+                        <div class="container4">
+                            <div class="isian5">
+                                <p style="color: white;"><b>FRD</b></p>
+                            </div>
+                            <div>
+                                <p style="color: gray; margin-top: 0%">| @ 2026
+                                    Portofolio
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <script src="./assets/script/index.js"></script>
+                </body>
+            </html>
